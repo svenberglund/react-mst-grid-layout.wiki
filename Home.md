@@ -2,7 +2,7 @@
 
 ## (this is a draft)
 
-## Steps in how to use
+## Four steps in how to use
 
 1.  Implement the renderElement function in your own implementation of the GridElementSuper class
 
