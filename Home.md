@@ -65,7 +65,7 @@ Add component:
 ```
 
 
-4. ** Start publishing** to the grid!
+4. **Start publishing** to the grid!
 
 ```
     publish(channelIndex, {some : "awsome data", some_other : "amusing data" });
