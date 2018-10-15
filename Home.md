@@ -53,8 +53,8 @@ Add component:
 ```
     // i is the component index, the rest of the params are react-grid-layout standard
     let layoutMap = { i: '0', x: 0, y: 0, w: 4, h: 3};
-    let subscriptionMap = {some:"initial data"};
-    subscriberGrid.addSubscriberGridItem( `first`, "awsome", layoutMap, subscriptionMap);
+    let subscriptionMap = {some:"initial data" , some_other: "initial data" };
+    subscriberGrid.addSubscriberGridItem( "awsome", layoutMap, subscriptionMap);
 
 ```
 3.  **Wire the publish channels** to the component indexes
