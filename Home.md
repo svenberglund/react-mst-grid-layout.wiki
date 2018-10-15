@@ -4,30 +4,28 @@
 
 ## Four steps in how to use
 
-1.  Implement the renderElement function in your own implementation of the GridElementSuper class
+1.  Implement the renderElement function in your own override of the GridElementSuper class (using your own favorite UI framework)
 
 Example:
 ```
-// This is the 'color' test implementation that uses styled components 
+export default class GridElementAwsome extends GridElementSuper{
+        static renderElement(i, sm) {
 
-export default class GridElementColor extends GridElementSuper{
+                // In this method you do whatever you want with sm, which is the 'subscription map' i.e.
+                // the data that you have published to the grid item. Only you know what that data is...
+                // ...well OK if you don't know then you can use a implementation like below that lists the
+                // content of the map (or fall back on the super class which does just the same)..
 
-// The parameters given to the renderElement method:
-// i : the element index, shall always be given as the 'key' property to the enclosing tag.
-// l : the map with what ever data you publish to the particular element 
+                // The only rule here is that you shall use the i parameter as key for the enclosing div.
 
-  static renderElement(i, l){
-    let rgbMap = JSON.parse(l.subscriptionMap.get('rgb'));
-    return <Wrapper key={i}>
-      <ColoredWrapper txtColor={`rgb(${rgbMap['rgbH']},${rgbMap['rgbL']},${rgbMap['rgbH']})`} >
-          Color: {`rgb(${rgbMap['rgbH']},${rgbMap['rgbL']},${rgbMap['rgbH']})`} 
-    </ColoredWrapper>
-    <div>
-    <span className="text"> 
-    Data: {l.subscriptionMap.get('series')}</span>
-    </div>
-  </Wrapper>;
-  }
+
+                let listItems =[...sm.keys()].map((key) =>
+                        <li key={key}>{key} : {sm.get(key)}</li>
+                );
+                return <div key={i}>
+                        <ul>{listItems}</ul>
+                </div>;
+        };
 }
 ```
 
