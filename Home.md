@@ -14,10 +14,9 @@ export default class GridElementAwsome extends GridElementSuper{
                 // In this method you do whatever you want with sm, which is the 'subscription map' i.e.
                 // the data that you have published to the grid item. Only you know what that data is...
                 // ...well OK if you don't know then you can use a implementation like below that lists the
-                // content of the map (or fall back on the super class which does just the same)..
+                // content of the map (or fall back on the super class which does just the same).
 
                 // The only rule here is that you shall use the i parameter as key for the enclosing div.
-
 
                 let listItems =[...sm.keys()].map((key) =>
                         <li key={key}>{key} : {sm.get(key)}</li>
