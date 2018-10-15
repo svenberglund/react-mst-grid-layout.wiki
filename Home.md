@@ -30,7 +30,7 @@ export default class GridElementAwsome extends GridElementSuper{
 Register the class with a name via the inherited register method
 
 ```
-GridElementAwsome.register("colorRender", GridElementAwsome);
+GridElementAwsome.register("aswsome", GridElementAwsome);
 
 ```
 
@@ -53,7 +53,7 @@ Add component:
     // i is the component index, the rest of the params are react-grid-layout standard
     let layoutMap = { i: '0', x: 0, y: 0, w: 4, h: 3};
     let subscriptionMap = {some:"initial data"};
-    subscriberGrid.addSubscriberGridItem( `first`, "colorRender", layoutMap, subscriptionMap);
+    subscriberGrid.addSubscriberGridItem( `first`, "awsome", layoutMap, subscriptionMap);
 
 ```
 
