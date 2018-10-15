@@ -1,7 +1,7 @@
 # How to use the SubscriberGrid.js 
 
 ## (this is a draft)
-When this framework is a little more feature complete and has been tested more it will be packed in a node module (everything that is now in the 'framework' folder in the source to this project). For now, you have to do a lot of different messy imports for this to work but this will be taken care of... eventually.
+When this framework is [a little more feature complete and has been tested more](https://github.com/svenberglund/SubscriberGrid/projects/1) it will be packed in a node module (everything that is now in the 'framework' folder in the source to this project). For now, you have to do a lot of different messy imports for this to work but this will be taken care of... eventually.
 
 ## Four steps in how to use
 
