@@ -27,8 +27,36 @@ export default class GridElementAwsome extends GridElementSuper{
         };
 }
 ```
+Register the class with a name via the inherited register method
 
-2.  Define a grid and add components to it using the render method you have implemented
+```
+GridElementAwsome.register("colorRender", GridElementAwsome);
+
+```
+
+
+2.  Define a grid and add components to it using the render method(s) you have implemented
+
+Render grid:
+
+```
+        <SubscriberGridLayout
+          compactType="vertical" // default : none
+          breakpoint="lg" // default : 'lg' = 12 columns
+          rowHeight={30} // default : 30
+          gridStyle={{ backgroundColor: 'LightSteelBlue' }}
+        />
+        {/*  All the params except gridStyle are react-grid-layout standard  */}
+```
+Add component:
+```
+    // i is the component index, the rest of the params are react-grid-layout standard
+    let layoutMap = { i: '0', x: 0, y: 0, w: 4, h: 3};
+    let subscriptionMap = {some:"initial data"};
+    subscriberGrid.addSubscriberGridItem( `first`, "colorRender", layoutMap, subscriptionMap);
+
+```
+
 
 3.  Wire the publish channels to the component indexes
 
