@@ -5,7 +5,7 @@ When this framework is a little more feature complete and has been tested more i
 
 ## Four steps in how to use
 
-1.  Implement the renderElement function in your own override of the GridElementSuper class (using your own favorite UI framework)
+1.  **Implement the renderElement function** in your own override of the GridElementSuper class (using your own favorite UI framework)
 
 Example:
 ```
@@ -36,7 +36,7 @@ GridElementAwsome.register("aswsome", GridElementAwsome);
 ```
 
 
-2.  Define a grid and add components to it using the render method(s) you have implemented
+2.  **Define a grid and add components** to it using the render method(s) you have implemented
 
 Render grid:
 
@@ -57,9 +57,16 @@ Add component:
     subscriberGrid.addSubscriberGridItem( `first`, "awsome", layoutMap, subscriptionMap);
 
 ```
-3.  Wire the publish channels to the component indexes
+3.  **Wire the publish channels** to the component indexes
+
+```
+    // save the subscriptions in a map if you want to be able to unsubscribe
+    this.state.subscriptions.set(componentIndex, subscribeToChannel(componentIndex, channelIndex ));
+```
 
 
+4. ** Start publishing** to the grid!
 
-
-4.  Start publishing to the grid!
+```
+    publish(channelIndex, {some : "awsome data", some_other : "amusing data" });
+```
