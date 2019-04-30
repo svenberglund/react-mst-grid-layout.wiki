@@ -1,7 +1,7 @@
-# How to use the SubscriberGrid.js 
+# How to use the react-mst-grid-layout.js 
 
 ## (this is a draft)
-When this framework is [a little more feature complete and has been tested more](https://github.com/svenberglund/SubscriberGrid/projects/1) it will be packed in a node module (everything that is now in the 'framework' folder in the source to this project). For now, you have to do a lot of different messy imports for this to work but this will be taken care of... eventually.
+When this framework is [a little more feature complete and has been tested more](https://github.com/svenberglund/react-mst-grid-layout/projects/1) it will be packed in a node module (everything that is now in the 'framework' folder in the source to this project). For now, you have to do a lot of different messy imports for this to work but this will be taken care of... eventually.
 
 ## Four steps in how to use
 
@@ -41,7 +41,7 @@ GridElementAwsome.register("aswsome", GridElementAwsome);
 Render grid:
 
 ```
-        <SubscriberGridLayout
+        <MstGridLayout
           compactType="vertical" // default : none
           breakpoint="lg" // default : 'lg' = 12 columns
           rowHeight={30} // default : 30
@@ -54,7 +54,7 @@ Add component:
     // i is the component index, the rest of the params are react-grid-layout standard
     let layoutMap = { i: '0', x: 0, y: 0, w: 4, h: 3};
     let subscriptionMap = {some:"initial data" , some_other: "initial data" };
-    subscriberGrid.addSubscriberGridItem( "awsome", layoutMap, subscriptionMap);
+    mstGrid.addMstGridItem( "awsome", layoutMap, subscriptionMap);
 
 ```
 3.  **Wire the publish channels** to the component indexes
