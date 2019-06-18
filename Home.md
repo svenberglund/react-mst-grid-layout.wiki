@@ -112,7 +112,7 @@ Examples can be seen in demo branch of [publishing](https://github.com/svenbergl
 
 
 ## Multiple grids
-In the above example we create one `<RMGL.MstGridLayout...` component and we fill it up with grid items where the index in the `layout map` lets us define publish channels to the items. We used "defaultGrid" channels to publish. The "defaultGrid" is pre defined.
+In the above example we create one `<RMGL.MstGridLayout...` component and we fill it up with grid items where the index in the `layout map` lets us define publish channels to the items. We used "defaultGrid" channels to publish. The "defaultGrid" is pre defined.\
 If you want to build several grid components in your application you can consequently also define and name several different "grid objects" to which you then define and wire your channels. 
 ```
 RMGL.mstGrids.addMstGrid("mySecondGrid")
