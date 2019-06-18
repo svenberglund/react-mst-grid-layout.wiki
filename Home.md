@@ -1,7 +1,10 @@
 # How to use the react-mst-grid-layout.js 
 
-## (this is a draft)
-When this framework is [a little more feature complete and has been tested more](https://github.com/svenberglund/react-mst-grid-layout/projects/1) it will be packed in a node module (everything that is now in the 'framework' folder in the source to this project). For now, you have to do a lot of different messy imports for this to work but this will be taken care of... eventually.
+## Import npm module
+
+```
+npm install react-mst-grid-layout --save-dev
+```
 
 ## Four steps in how to use
 
