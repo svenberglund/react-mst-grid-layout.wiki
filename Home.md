@@ -32,7 +32,7 @@ export default class GridElementAwsome{
 }
 ```
 **remark**\
-In the renderElement method you do whatever you want with sm, which is the 'subscription data map' i.e.
+In the `renderElement` method you do whatever you want with sm, which is the 'subscription data map' i.e.
 the data that you intend to publish to the grid item. Only you know what that data is...
 ...well OK if you don't know then you can use a implementation like the above that lists the
 content of the map. You can also start by falling back on the super class implementation that does just the same.
@@ -78,7 +78,7 @@ Add component:
 
 ```
 **remark**\
-In this case the _i_ param in the _layoutMap_ object is the index that needs to be unique and that later (below) shall be reused to wire the component to a publish channel. The rest of the params in _layoutMap_ are again react-grid-layout standard and are documented and described on the [project show case pages](https://strml.github.io/react-grid-layout/examples/0-showcase.html).
+In this case the `i` param in the `layoutMap` object is the index that needs to be unique and that later (below) shall be reused to wire the component to a publish channel. The rest of the params in `layoutMap` are again _react-grid-layout_ standard and are documented and described on the [project showcase pages](https://strml.github.io/react-grid-layout/examples/0-showcase.html).
 
 ### (3) Wire the publish channels to the component indexes
 
