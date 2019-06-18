@@ -82,12 +82,20 @@ In this case the `i` param in the `layoutMap` object is the index that needs to 
 
 ### (3) Wire the publish channels to the component indexes
 
+Tie the component index to a channel index via the `PubSubAPI.subscribe` method.  
 ```
+     RMGL.PubSubAPI.subscribe("defaultGrid",i, channelIndex )
+```
+You probably want to save the subscriptions in a map if you want to be able to unsubscribe:
 
-    // save the subscriptions in a map if you want to be able to unsubscribe 
-    // (i is the component index)  
-
+```  
     this.state.subscriptions.set(i, RMGL.PubSubAPI.subscribe("defaultGrid",i, channelIndex ));
+
+    // unsubscribing
+
+     RMGL.PubSubAPI.unSubscribe(this.state.subscriptions.get(i));
+     this.state.subscriptions.delete(i);
+    
 ```
 
 
