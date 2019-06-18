@@ -8,7 +8,7 @@ npm install react-mst-grid-layout --save-dev
 
 ## Four steps in how to use
 
-1.  **Implement the renderElement function** in your own grid element class.\
+### (1) Implement the renderElement function in your own grid element class
 (For now we are doing this in pure es5. Soon to come up: This documentation will be updated with a es6 version of doing this as a Override of the GridElementSuper class ) 
 
 Implement it using your own favorite UI framework
@@ -45,7 +45,7 @@ RMGL.GridElementSuper.register("awsome", GridElementAwsome)
 ```
 
 
-2.  **Define a grid and add components** to it using the render method(s) you have implemented
+### (2) Define a grid and add components to it using the render method(s) you have implemented
 
 Render grid:
 
@@ -68,7 +68,7 @@ Add component:
     grid.addMstGridItem( "awsome", layoutMap, subscriptionMap);
 
 ```
-3.  **Wire the publish channels** to the component indexes
+### (3) Wire the publish channels to the component indexes
 
 ```
 
@@ -77,7 +77,7 @@ Add component:
 ```
 
 
-4. **Start publishing** to the grid!
+### (4) Start publishing to the grid!
 
 ```
     publish(channelIndex, {some : "awsome data", some_other : "amusing data" });
