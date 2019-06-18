@@ -87,7 +87,7 @@ In this case the `i` param in the `layoutMap` object is the index that needs to 
     // save the subscriptions in a map if you want to be able to unsubscribe 
     // (i is the component index)  
 
-    this.state.subscriptions.set(i, RMGL.PubSubAPI.subscribe(i, channelIndex ));
+    this.state.subscriptions.set(i, RMGL.PubSubAPI.subscribe("defaultGrid",i, channelIndex ));
 ```
 
 
