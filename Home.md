@@ -104,3 +104,8 @@ You probably want to save the subscriptions in a map if you want to be able to u
 ```
     publish(channelIndex, {some : "awsome data", some_other : "amusing data" });
 ```
+
+## Complex data
+
+The publish-subscribe implementation is built upon publishing name-value stores (referred to above as the _subscription data map_) to grid items. If you want to publish complex data, e.g. one parameter in your subscription data map containing a series of values, then use `JSON.stringify` and `JSON.parse` respectively when publishing and consuming the data.\
+Examples can be seen in demo branch of [publishing](https://github.com/svenberglund/react-mst-grid-layout/blob/demo/src/worker/simulation.worker.jsx) and [subscribing](https://github.com/svenberglund/react-mst-grid-layout/blob/demo/src/grid-elements/gridElementColor.jsx) to such data.
