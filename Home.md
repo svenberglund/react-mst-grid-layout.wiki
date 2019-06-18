@@ -9,7 +9,7 @@ npm install react-mst-grid-layout --save-dev
 ## Four steps in how to use
 
 ### (1) Define your own grid element class in which you implement a renderElement function
-For now we are doing this in pure es5. The plan is to update this documentation (and the module) with a slightly more elegant way of doing this the es6 way as a Override of the GridElementSuper class.
+For now we are doing the class and function definition below without inheritance. The plan is to update this documentation (and the module) with a slightly more elegant way of doing this the es6 way as a Override of the GridElementSuper class. The below way of doing it will still be supported however.
 
 Implement it using your own favorite UI framework (for examples using echarts-for-react and styled-components see [demo branch](https://github.com/svenberglund/react-mst-grid-layout/tree/demo/src/grid-elements)).
 
