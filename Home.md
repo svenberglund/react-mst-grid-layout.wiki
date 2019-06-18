@@ -72,8 +72,9 @@ Add component:
 
 ```
 
-    // save the subscriptions in a map if you want to be able to unsubscribe (the component
-    this.state.subscriptions.set(componentIndex, RMGL.PubSubAPI.subscribe(componentIndex, channelIndex ));
+    // save the subscriptions in a map if you want to be able to unsubscribe 
+    // (i is the component index)  
+    this.state.subscriptions.set(i, RMGL.PubSubAPI.subscribe(i, channelIndex ));
 ```
 
 
