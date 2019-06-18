@@ -63,6 +63,10 @@ Render grid:
         />
         {/*  All the params except gridStyle are react-grid-layout standard  */}
 ```
+**remark**\
+To tweak and design your grid the way you want it, there are plenty of configuration options exemplified 
+at [react-grid-layout project](https://strml.github.io/react-grid-layout/examples/0-showcase.html).
+
 Add component:
 ```
     grid = RMGL.mstGrids.getGrid("defaultGrid");
@@ -73,12 +77,16 @@ Add component:
     grid.addMstGridItem( "awsome", layoutMap, subscriptionMap);
 
 ```
+**remark**\
+In this case the _i_ param in the _layoutMap_ object is the index that needs to be unique and that later (below) shall be reused to wire the component to a publish channel. The rest of the params in _layoutMap_ are again react-grid-layout standard and are documented and described on the [project show case pages](https://strml.github.io/react-grid-layout/examples/0-showcase.html).
+
 ### (3) Wire the publish channels to the component indexes
 
 ```
 
     // save the subscriptions in a map if you want to be able to unsubscribe 
     // (i is the component index)  
+
     this.state.subscriptions.set(i, RMGL.PubSubAPI.subscribe(i, channelIndex ));
 ```
 
