@@ -40,7 +40,7 @@ export default class GridElementAwsome{
 Register the class with a name via the register method:
 
 ```
-RMGL.GridElementSuper..register("awsome", GridElementAwsome)
+RMGL.GridElementSuper.register("awsome", GridElementAwsome)
 
 ```
 
