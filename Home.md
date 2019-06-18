@@ -8,11 +8,17 @@ npm install react-mst-grid-layout --save-dev
 
 ## Four steps in how to use
 
-1.  **Implement the renderElement function** in your own override of the GridElementSuper class (using your own favorite UI framework)
+1.  **Implement the renderElement function** in your own grid element class.\ 
+(For now we are doing this in pure es5. Soon to come up: This documentation will be updated with a es6 version of doing this as a Override of the GridElementSuper class ) 
+
+Implement it using your own favorite UI framework
 
 Example:
 ```
-export default class GridElementAwsome extends GridElementSuper{
+import RMGL from 'react-mst-grid-layout'; // RMGL object exposes entire API
+
+
+export default class GridElementAwsome{
         static renderElement(i, sm) {
 
                 // In this method you do whatever you want with sm, which is the 'subscription map' i.e.
@@ -31,10 +37,10 @@ export default class GridElementAwsome extends GridElementSuper{
         };
 }
 ```
-Register the class with a name via the inherited register method
+Register the class with a name via the register method:
 
 ```
-GridElementAwsome.register("aswsome", GridElementAwsome);
+RMGL.GridElementSuper..register("awsome", GridElementAwsome)
 
 ```
 
@@ -44,7 +50,7 @@ GridElementAwsome.register("aswsome", GridElementAwsome);
 Render grid:
 
 ```
-        <MstGridLayout
+        <RMGL.MstGridLayout
           compactType="vertical" // default : none
           breakpoint="lg" // default : 'lg' = 12 columns
           rowHeight={30} // default : 30
@@ -54,17 +60,20 @@ Render grid:
 ```
 Add component:
 ```
+    grid = RMGL.mstGrids.getGrid("defaultGrid");
+
     // i is the component index, the rest of the params are react-grid-layout standard
     let layoutMap = { i: '0', x: 0, y: 0, w: 4, h: 3};
     let subscriptionMap = {some:"initial data" , some_other: "initial data" };
-    mstGrid.addMstGridItem( "awsome", layoutMap, subscriptionMap);
+    grid.addMstGridItem( "awsome", layoutMap, subscriptionMap);
 
 ```
 3.  **Wire the publish channels** to the component indexes
 
 ```
-    // save the subscriptions in a map if you want to be able to unsubscribe
-    this.state.subscriptions.set(componentIndex, subscribeToChannel(componentIndex, channelIndex ));
+
+    // save the subscriptions in a map if you want to be able to unsubscribe (the component
+    this.state.subscriptions.set(componentIndex, RMGL.PubSubAPI.subscribe(componentIndex, channelIndex ));
 ```
 
 
