@@ -10,7 +10,7 @@ npm install react-mst-grid-layout --save-dev
 
 ### (1) Define your own grid element class in which you implement a renderElement function
 
-Implement it using your own favorite UI framework (for examples using echarts-for-react and styled-components see [demo branch](https://github.com/svenberglund/react-mst-grid-layout/tree/demo/src/grid-elements)).
+Implement it using your own favorite UI framework (examples using _echarts-for-react_ and _styled-components_ are available in [demo branch](https://github.com/svenberglund/react-mst-grid-layout/tree/demo/src/grid-elements)).
 
 Example:
 ```
