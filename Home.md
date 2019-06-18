@@ -32,7 +32,7 @@ export default class GridElementAwsome{
 }
 ```
 **remark**\
-In the `renderElement` method you do whatever you want with sm, which is the 'subscription data map' i.e.
+In the `renderElement` method you do whatever you want with `sm`, which is the 'subscription data map' i.e.
 the data that you intend to publish to the grid item. Only you know what that data is...
 ...well OK if you don't know then you can use a implementation like the above that lists the
 content of the map. You can also start by falling back on the super class implementation that does just the same.
