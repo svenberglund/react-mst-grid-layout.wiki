@@ -109,3 +109,14 @@ You probably want to save the subscriptions in a map if you want to be able to u
 
 The publish-subscribe implementation is built upon publishing name-value stores (referred to above as the _subscription data map_) to grid items. If you want to publish complex data, e.g. one parameter in your subscription data map containing a series of values, then use `JSON.stringify` and `JSON.parse` respectively when publishing and consuming the data.\
 Examples can be seen in demo branch of [publishing](https://github.com/svenberglund/react-mst-grid-layout/blob/demo/src/worker/simulation.worker.jsx) and [subscribing](https://github.com/svenberglund/react-mst-grid-layout/blob/demo/src/grid-elements/gridElementColor.jsx) to such data.
+
+
+## Multiple grids
+In the above example we create one `<RMGL.MstGridLayout...` component and we fill it up with grid items where the index in the `layout map` lets us define publish channels to the items. We used "defaultGrid" channels to publish. The "defaultGrid" is pre defined.
+If you want to build several grid components in your application you can consequently also define and name several different "grid objects" to which you then define and wire your channels. 
+```
+RMGL.mstGrids.addMstGrid("mySecondGrid")
+...
+RMGL.mstGrids.removeMstGrid("mySecondGrid")
+```
+It is intended (but not necessary) to use different such grid objects for the different grid components.
