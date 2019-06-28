@@ -120,7 +120,7 @@ By accessing the object ` grid = RMGL.mstGrids.getGrid("defaultGrid");` it can b
 this.grid.setGridItemLayout(i, this.grid.getGridItemLayout(i).set('static', true));
 
 ```
-See a more generic example [(onLockAllClick) in demo branch](../../blob/demo/src/components/invokerComponent.jsx) 
+See a more generic example [(onLockAllClick) in demo branch](../blob/demo/src/components/invokerComponent.jsx) 
 
 
 ## Multiple grids
