@@ -122,6 +122,12 @@ this.grid.setGridItemLayout(i, this.grid.getGridItemLayout(i).set('static', true
 ```
 See a more generic example [(onLockAllClick) in demo branch](../blob/demo/src/components/invokerComponent.jsx) 
 
+## Programmatic mainpulation of grid items
+Just like locking the grid items (above) all layout properties can be manipulated via API by accessing the layout maps `RMGL.mstGrids.getGrid("defaultGrid").getGridItemLayout(i);` . Examles of such layout mainipulations are available in the method [`onChangeClick` in demo branch](../blob/demo/src/components/invokerComponent.jsx). For a documentation of the layout maps format see [react-grid-layout](https://strml.github.io/react-grid-layout/examples/0-showcase.html).
+
+
+
+
 
 ## Multiple grids
 In the above example we create one `<RMGL.MstGridLayout...` component and we fill it up with grid items where the index in the `layout map` lets us define publish channels to the items. We used "defaultGrid" channels to publish. The "defaultGrid" is pre defined.\
