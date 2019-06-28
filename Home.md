@@ -108,6 +108,8 @@ You probably want to save the subscriptions in a map if you want to be able to u
     publish(channelIndex, {some : "awsome data", some_other : "amusing data" });
 ```
 
+# Advanced usage
+
 ## Complex data
 
 The publish-subscribe implementation is built upon publishing name-value stores (referred to above as the _subscription data map_) to grid items. If you want to publish complex data, e.g. one parameter in your subscription data map containing a series of values, then use `JSON.stringify` and `JSON.parse` respectively when publishing and consuming the data.\
