@@ -1,6 +1,6 @@
 # How to use the react-mst-grid-layout.js 
 
-**/!\ Note /!\ This framework is still a beta. There are some unresolved issues appearing when running a npm production build. Hopefully to be resolved soon.**
+**/!\ Note /!\ This framework is still a beta. The issues marked as MS1 at [https://github.com/svenberglund/react-mst-grid-layout/projects/1] will be resolved to the first non beta release.**
 
 
 ## Import npm module
