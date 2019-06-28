@@ -139,7 +139,5 @@ RMGL.mstGrids.removeMstGrid("mySecondGrid")
 ```
 It is intended (but not necessary) to use different such grid objects for the different grid components.
 
-## Programmatic layout and item modifications
-
 
 
