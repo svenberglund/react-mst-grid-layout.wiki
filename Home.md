@@ -21,7 +21,8 @@ Example:
 import RMGL from 'react-mst-grid-layout'; // RMGL object exposes entire API
 
 
-export default class GridElementAwsome{
+export default class GridElementAwsome extends RMGL.GridElementSuper {
+
         static renderElement(i, sm) {
                 // The only rule here is that you shall use the i parameter as key for the enclosing div.
                 // with sm (the subscription data map) you do what ever you want, see below
@@ -38,13 +39,8 @@ export default class GridElementAwsome{
 **remark**\
 In the `renderElement` method you do whatever you want with `sm`, which is the 'subscription data map' i.e.
 the data that you intend to publish to the grid item. Only you know what that data is...
-...well OK if you don't know then you can use a implementation like the above that lists the
-content of the map. You can also start by falling back on the "super class implementation" that does just the same.
-```
-static renderElement(i, sm) {
-        return RMGL.GridElementSuper.renderElement(i, sm);
-    }
-```
+To start with you don't need to implement this method, it will fall back on the super class implementation (that just lists all data that is published to the component) and then you can go back to implement renderElement when you have the grid up and running.
+
 
 Now register the class with a name via the register method:
 
@@ -83,6 +79,7 @@ Add component:
 ```
 **remark**\
 In this case the `i` param in the `layoutMap` object is the index that needs to be unique and that later (below) shall be reused to wire the component to a publish channel. The rest of the params in `layoutMap` are again _react-grid-layout_ standard and are documented and described on the [project showcase pages](https://strml.github.io/react-grid-layout/examples/0-showcase.html).
+
 
 ### (3) Wire the publish channels to the component indexes
 
