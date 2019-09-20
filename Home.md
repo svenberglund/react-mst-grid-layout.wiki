@@ -9,6 +9,9 @@
 ```
 npm install react-mst-grid-layout --save-dev
 ```
+## ES6 module
+
+The published module contains es6. I've gathered some information about it [here](es6-module).
 
 ## Four steps in how to use
 
